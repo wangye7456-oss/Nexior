@@ -57,6 +57,7 @@
     "@solana/wallet-adapter-solflare": "^0.6.33",
     "@solana/wallet-adapter-walletconnect": "^0.1.21",
     "@solana/web3.js": "^1.98.2",
+    "@vercel/analytics": "^2.0.1",
     "@vueuse/motion": "^3.0.3",
     "aegis-web-sdk": "^1.41.13",
     "axios": "^1.6.0",
